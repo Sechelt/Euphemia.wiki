@@ -1,1 +1,1 @@
-Euphemia is a pixel editor based upon the Euphemia SDK.
+Euphemia is a Data Design and Data Management tool.
